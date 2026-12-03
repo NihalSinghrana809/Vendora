@@ -3,9 +3,9 @@ export const getAdminDashboard=(req,res)=>{
         success: true,
         message: "Welcome to Admin Dashboard",
         user: {
-            id:req.currentUser._id,
-            username:req.currentUser.username,
-            role:req.currentUser.role
+            id: req.currentUser._id,
+            username: req.currentUser.username,
+            role: req.currentUser.role
         }
     });
 };
