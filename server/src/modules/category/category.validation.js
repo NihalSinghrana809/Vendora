@@ -40,7 +40,7 @@ const updateCategorySchema=z.object({
 	);
 
 const categoryIdSchema=z.object({
-	id:objectIdSchema
+	id: objectIdSchema
 }).strict();
 
 export{
